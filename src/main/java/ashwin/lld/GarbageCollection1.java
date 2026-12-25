@@ -1,4 +1,8 @@
-class Movie {
+package ashwin.lld;
+
+import java.util.Scanner;
+
+ class Movie {
     static int countCreation = 0;
     static int countDeletion = 0;
     int duration;

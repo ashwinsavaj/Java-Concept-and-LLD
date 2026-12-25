@@ -1,3 +1,5 @@
+package ashwin.lld;
+
 class Outer {
     String outerData = "outerData";
     static String outerStaticData = "outerStaticData";
